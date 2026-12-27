@@ -7,7 +7,8 @@
 <ul><li><strong>OAuth access and refresh tokens</strong> for the authorized YouTube channel, used only to call the YouTube Data API on the owner's behalf.</li>
 <li><strong>The authorized channel's name</strong> (channels.list, mine=true), shown once to confirm the right channel was chosen.</li>
 <li><strong>Playlist names</strong> of that channel, only to find or create the playlist a video is added to.</li>
-<li><strong>The ID and URL of each uploaded video</strong>, returned by the API after the upload.</li></ul>
+<li><strong>The ID and URL of each uploaded video</strong>, returned by the API after the upload.</li>
+<li><strong>The list and status of the owner's own uploaded videos</strong> (videos.list / videos.update), read and changed only to manage their visibility (public, unlisted, private) and metadata.</li></ul>
 <h2>How the data is used, stored and shared</h2>
 <ul><li>Data is used only to upload and organize the owner's own videos on the owner's own channels.</li>
 <li>Tokens and video IDs are stored only in local files on the owner's computer. Nothing is sent to any server other than Google's.</li>
